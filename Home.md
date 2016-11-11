@@ -30,7 +30,9 @@ NOTE: 902 MHz - 928 MHz is the 33 cm Amateur Radio Band in the USA.
 
 When LoRa is used under FCC Part 15 frequency hopping is a requirement. Most of the time the packets are AES encrypted.
 
-This is a given if an upper layer protocol called LoRaWAN is also part of the implementation. The Amateur Radio LoRa Beacon code does the following:
+This is a given if an upper layer protocol called LoRaWAN is also part of the implementation. 
+
+The Amateur Radio LoRa Beacon code does the following:
 
 NO ENCRYPTION IS USED. Transmissions are completely in the clear for two reasons. You can apply FCC Part 97 rules thus allowing operation on a single frequency making it easy to conduct RF propagation studies. An encrypted beacon would not permit use by the entire Amateur Radio community.
 
