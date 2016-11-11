@@ -114,3 +114,13 @@ You can make use of this data using a free application from Google called "Googl
 
 Here is an example:
 ![Google_Earth](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/Beacon_Propagation_Study_using_Google_Earth.jpg)
+
+## What else is possible?
+
+As you may have observed, the project boxes chosen were not a tight fit for good reason.
+
+Here are some of the possibilities:
+
+1) Add another sensor at the beacon transmitter such as one that measures temperature and / or barometric pressure. Modify the code to read it and send the data in one of the packets.
+
+2) Remember, this device is now being operated as a licensed Amateur Radio station. You could drive a small amplifier to give the beacon more power. FCC rules allow this to be as high as 100 W but this technology does not need anything remotely approaching that power level.
