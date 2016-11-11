@@ -107,3 +107,10 @@ Here are a few important things to consider:
 The antenna shown below is a 5 dBi omni-directional vertical antenna inside and high in the rafters of a wood frame garage. The structure is at an elevation of 450 feet above mean sea level (MSL). 
 
 ![Base_Omni_Vertical](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/Base_station_5_dB_Omni_Vertical.jpg?raw=true) 
+
+## OK the beacon and receiver work. Now what?
+
+You can make use of this data using a free application from Google called "Google Earth."
+
+Here is an example:
+![Google_Earth](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/Beacon_Propagation_Study_using_Google_Earth.jpg)
