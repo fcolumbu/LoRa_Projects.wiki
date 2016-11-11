@@ -28,6 +28,8 @@ This is a given if an upper layer protocol called LoRaWAN is also part of the im
 
 NO ENCRYPTION IS USED. Transmissions are completely in the clear for two reasons. You can apply FCC Part 97 rules thus allowing operation on a single frequency making it easy to conduct RF propagation studies. An encrypted beacon would not permit use by the entire Amateur Radio community.
 
+For more details of the FCC regulation please refer to §97.203 Beacon station. http://www.arrl.org/part-97-text
+
 The following is a list of parts used to construct this project. It is not an advertisement or endorsement. It is here to allow an interested party to construct the project. 
 
 **Please remember that if you are the first person constructing such a beacon, you must build 2. **
