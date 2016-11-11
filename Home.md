@@ -14,7 +14,8 @@ The "examples" folder contains the original reference code from Libelium Comunic
 
 The folders "SX_01a_TX_LoRa" and "SX_01b_RX_LoRa" contain modifications to construct an Amateur Radio LoRa Beacon.
 
-## _**Please remember to edit SX_01a_TX_LoRa.ino  Lines 41, 44, and 45 to send your callsign and location information.**_
+## _**Please remember to edit SX_01a_TX_LoRa.ino  
+Lines 41, 44, and 45 to send your callsign and location information.**_
  
 
 There were also a few fixes to the LoRa Arduino libraries to allow them to compile using newer versions of the Arduino IDE and to enable an RSSI indication when a valid packet is received.
