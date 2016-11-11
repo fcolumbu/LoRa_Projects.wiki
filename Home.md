@@ -1,5 +1,15 @@
 Welcome to the LoRa_Projects wiki!
 
+What is LoRa?
+
+LoRa, proprietary, CSS modulation (chirped spread spectrum) technology used for LPWAN patented by Semtech by LoRa Alliance used by LoRaWAN.
+
+Where can I learn about the bigger picture of LoRa and LoRaWAN?
+
+https://www.lora-alliance.org/
+
+
+
 The "examples" folder contains the original reference code from Libelium Comunicaciones Distribuidas S.L. 
 The folders "SX_01a_TX_LoRa" and "SX_01b_RX_LoRa" contain modifications to construct an Amateur Radio LoRa Beacon. 
 
@@ -27,6 +37,26 @@ This list is for one device:
 1) SMA female jack to RP SMA male right angle pigtail cable RG178 15cm 6inch - sold on Amazon.com
    https://www.amazon.com/gp/product/B01CWJ4MFK/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
 
-1) Project Enclosure - Twin Industries P/N B30-7100
+1) Project Enclosure - Twin Industries P/N B30-7100 - available from multiple vendors
 
 
+When this project was initially started, the first device was assembled on an Adafruit Arduino prototype assembly as follows:
+
+![Prototype_photo_1](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/20161015_101259.jpg?raw=true)
+
+![Prototype_photo_2](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/20161015_101440.jpg?raw=true)
+
+![Prototype_photo_3](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/20161015_101702.jpg?raw=true)
+
+The following are photos of one unit in a plastic project box of unknown origin:
+
+![unknown_mfgr_1](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/20161105_160539.jpg?raw=true)
+
+![unknown_mfgr_2](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/20161105_160628.jpg?raw=true)
+
+
+These are photos of the unit constructed using the Twin Industries P/N B30-7100 plastic project enclosure.
+
+![B30-7100_1](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/Using_B30-7100_project_box-1.jpg?raw=true)
+
+![B30-7100_2](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/Using_B30-7100_project_box-2.jpg?raw=true)
