@@ -18,10 +18,11 @@ The folders "SX_01a_TX_LoRa" and "SX_01b_RX_LoRa" contain modifications to const
 ## _**Lines 41, 44, and 45 to send your callsign and location information.**_
  
 `char message0 [] = "Packet 1, CQ CQ CQ de WA2KWR";`
-`char message1 [] = "Packet 1, wanting to see if received packet is the same as sent packet";`
-`char message2 [] = "Packet 2, broadcast test";`
+
 `char message3 [] = "Packet 2, LoRa Beacon de WA2KWR, Morgan Hill, CA 95037 USA";`
+
 `char message4 [] = "Packet 3, LoRa Beacon de WA2KWR, Grid: CM97ed"; `
+
 
 There were also a few fixes to the LoRa Arduino libraries to allow them to compile using newer versions of the Arduino IDE and to enable an RSSI indication when a valid packet is received.
 
