@@ -32,6 +32,9 @@ The same target hardware that is used as the transmitter can also be used as the
 
 1) Arduino UNO - available from multiple vendors
 
+1) 9 VDC wall pack adapter suitable for Arduino for your base station beacon transmitter 
+   - available from multiple vendors
+
 1) LoRa Radio Shield for Arduino - 900 / 915 MHz by Cooking Hacks - 3 piece kit sold on Amazon.com
    https://www.amazon.com/gp/product/B019CQOBVQ/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1
    (The assumption is that once you move from using the "rubber duck antenna" included in the kit,
@@ -63,7 +66,9 @@ The following are photos of one unit in a plastic project box of unknown origin:
 ![unknown_mfgr_2](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/20161105_160628.jpg?raw=true)
 
 
-These are photos of the unit constructed using the Twin Industries P/N B30-7100 plastic project enclosure.
+
+
+These below are photos of the unit constructed using the Twin Industries P/N B30-7100 plastic project enclosure.
 
 ![B30-7100_1](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/Using_B30-7100_project_box-1.jpg?raw=true)
 
@@ -80,6 +85,8 @@ Here are a few important things to consider:
 3) Keep your flexible coax as short as possible - 2 to 3 feet max - use a teflon jacketed RG178 or equivalent with SMA connectors.
 
 4) Elevation above surrounding terrain and structures is your friend. If your antenna is inside a structure, be sure that it is not a "Faraday cage." The signal will not do well inside a stucco walled structure with wire mesh lathe or aluminum siding.
+
+5) Safety - Note the use of a suitable gas discharge static suppressor / lightning arrestor with a copper ground wire tied to the structure's building ground rod.  
 
 The antenna shown below is a 5 dBi omni-directional vertical antenna inside and high in the rafters of a wood frame garage. The structure is at an elevation of 450 feet above mean sea level (MSL). 
 
