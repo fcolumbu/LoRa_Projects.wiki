@@ -1,10 +1,10 @@
-Welcome to the LoRa_Projects wiki!
+### **Welcome to the LoRa_Projects wiki!**
 
-What is LoRa?
+**What is LoRa?**
 
 LoRa, proprietary, CSS modulation (chirped spread spectrum) technology used for LPWAN patented by Semtech by LoRa Alliance used by LoRaWAN.
 
-Where can I learn about the bigger picture of LoRa and LoRaWAN?
+**Where can I learn about the bigger picture of LoRa and LoRaWAN?**
 
 https://www.lora-alliance.org/
 
@@ -21,10 +21,14 @@ This is a given if an upper layer protocol called LoRaWAN is also part of the im
 
 NO ENCRYPTION IS USED. Transmissions are completely in the clear for two reasons. You can apply FCC Part 97 rules thus allowing operation on a single frequency making it easy to conduct RF propagation studies. An encrypted beacon would not permit use by the entire Amateur Radio community.
 
-The following is a list of parts used to construct this project. It is not an advertisement or endorsement. It is here to allow an interested party to construct the project. Please remember that if you are the first person constructing such a beacon, you must build 2. The same target hardware that is used as the transmitter can also be used as the receiver.
+The following is a list of parts used to construct this project. It is not an advertisement or endorsement. It is here to allow an interested party to construct the project. 
+
+**Please remember that if you are the first person constructing such a beacon, you must build 2. **
+
+The same target hardware that is used as the transmitter can also be used as the receiver.
 
 
-This list is for one device:
+**This list is for one device:**
 
 1) Arduino UNO - available from multiple vendors
 
@@ -40,9 +44,13 @@ This list is for one device:
 1) Project Enclosure - Twin Industries P/N B30-7100 - available from multiple vendors
 
 
+
+
 When this project was initially started, the first device was assembled on an Adafruit Arduino prototype assembly as follows:
 
 ![Prototype_photo_1](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/20161015_101259.jpg?raw=true)
+
+Notice the use of an RP-SMA to standard SMA adapter as the Libelium Xbee module has an RP-SMA antenna.
 
 ![Prototype_photo_2](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/20161015_101440.jpg?raw=true)
 
@@ -60,3 +68,19 @@ These are photos of the unit constructed using the Twin Industries P/N B30-7100 
 ![B30-7100_1](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/Using_B30-7100_project_box-1.jpg?raw=true)
 
 ![B30-7100_2](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/Using_B30-7100_project_box-2.jpg?raw=true)
+
+## **So you really want your beacon signal to go the distance...**
+
+Here are a few important things to consider:
+
+1) By some definitions, 900 MHz is the lower end of the microwave radio spectrum so please treat it as such. The power levels are low, 100 mW or less so you must use a very low loss microwave grade coax.
+
+2) Keep the coax runs short - 50 feet or less of LMR-400 terminated with N-connectors. DO NOT USE PL259's!
+
+3) Keep your flexible coax as short as possible - 2 to 3 feet max - use a teflon jacketed RG178 or equivalent with SMA connectors.
+
+4) Elevation above surrounding terrain and structures is your friend. If your antenna is inside a structure, be sure that it is not a "Faraday cage." The signal will not do well inside a stucco walled structure with wire mesh lathe or aluminum siding.
+
+The antenna shown below is a 5 dBi omni-directional vertical antenna inside and high in the rafters of a wood frame garage. The structure is at an elevation of 450 feet above mean sea level (MSL). 
+
+![Base_Omni_Vertical](https://github.com/fcolumbu/LoRa_Projects/blob/master/Hardware_Photos/LoRa_for_Arduino/Base_station_5_dB_Omni_Vertical.jpg?raw=true) 
