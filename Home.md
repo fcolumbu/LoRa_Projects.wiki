@@ -40,7 +40,7 @@ For more details of the FCC regulation please refer to §97.203 Beacon station. 
 
 The following is a list of parts used to construct this project. It is not an advertisement or endorsement. It is here to allow an interested party to construct the project. 
 
-**Please remember that if you are the first person constructing such a beacon, you must build 2. **
+**Please remember that if you are the first person constructing such a beacon in your area, you must build 2 -- a LoRa beacon transmitter and a LoRa beacon receiver. **
 
 The same target hardware that is used as the transmitter can also be used as the receiver.
 
