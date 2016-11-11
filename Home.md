@@ -11,7 +11,13 @@ https://www.lora-alliance.org/
 
 
 The "examples" folder contains the original reference code from Libelium Comunicaciones Distribuidas S.L. 
-The folders "SX_01a_TX_LoRa" and "SX_01b_RX_LoRa" contain modifications to construct an Amateur Radio LoRa Beacon. 
+
+The folders "SX_01a_TX_LoRa" and "SX_01b_RX_LoRa" contain modifications to construct an Amateur Radio LoRa Beacon.
+
+## _**Please remember to edit SX_01a_TX_LoRa.ino  Lines 41, 44, and 45 to send your callsign and location information.**_
+ 
+
+There were also a few fixes to the LoRa Arduino libraries to allow them to compile using newer versions of the Arduino IDE and to enable an RSSI indication when a valid packet is received.
 
 NOTE: 902 MHz - 928 MHz is the 33 cm Amateur Radio Band in the USA.
 
@@ -32,8 +38,7 @@ The same target hardware that is used as the transmitter can also be used as the
 
 1) Arduino UNO - available from multiple vendors
 
-1) 9 VDC wall pack adapter suitable for Arduino for your base station beacon transmitter 
-   - available from multiple vendors
+1) 9 VDC wall pack adapter suitable for Arduino for your base station beacon transmitter - available from multiple vendors
 
 1) LoRa Radio Shield for Arduino - 900 / 915 MHz by Cooking Hacks - 3 piece kit sold on Amazon.com
    https://www.amazon.com/gp/product/B019CQOBVQ/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1
