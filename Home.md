@@ -131,4 +131,5 @@ Here are some of the possibilities:
 **### LATEST PERFORMANCE REPORT:**
 
 11/12/16
-With the base station antenna as shown in the above photo and no amplifier on the beacon, i.e. 20 dBm or 100 mW,a successful beacon reception was realize at a distance of 5.7 km (3.5 mi.) just setting the receiver on the car dashboard and using a "rubber duck" antenna. 
+
+With the base station antenna as shown in the above photo and no amplifier on the beacon, i.e. 20 dBm or 100 mW, a successful beacon reception was realize at a distance of 5.7 km (3.5 mi.) just setting the receiver on the car dashboard and using a "rubber duck" antenna. 
