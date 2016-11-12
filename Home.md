@@ -126,3 +126,9 @@ Here are some of the possibilities:
 2) Remember, this device is now being operated as a licensed Amateur Radio station. You could drive a small amplifier to give the beacon more power. FCC rules allow this to be as high as 100 W but this technology does not need anything remotely approaching that power level.
 
 3) Perhaps, this technology can evolve into a next generation APRS. Remember the hardware platforms are actually transceivers.
+
+
+**### LATEST PERFORMANCE REPORT:**
+
+11/12/16
+With the base station antenna as shown in the above photo and no amplifier on the beacon, i.e. 20 dBm or 100 mW,a successful beacon reception was realize at a distance of 5.7 km (3.5 mi.) just setting the receiver on the car dashboard and using a "rubber duck" antenna. 
